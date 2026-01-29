@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Техническое задание | StudentWorks</title>
+    <meta name="description" content="Форма для заполнения технического задания на разработку дипломного лендинга">
+    <meta property="og:title" content="Техническое задание | StudentWorks">
+    <meta property="og:description" content="Форма для заполнения технического задания на разработку дипломного лендинга">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <h1>StudentWorks</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="../index.html">Главная</a></li>
+                    <li><a href="../index.html#portfolio">Портфолио</a></li>
+                    <li><a href="../index.html#calculator">Калькулятор</a></li>
+                    <li><a href="../index.html#faq">FAQ</a></li>
+                    <li><a href="portfolio.html">Портфолио</a></li>
+                    <li><a href="brief.html">Бриф</a></li>
+                    <li><a href="audience.html">Для кого</a></li>
+                    <li><a href="docs.html">Документация</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="brief-header">
+            <div class="container">
+                <h1>Техническое задание на дипломный проект</h1>
+                <p>Заполните форму, чтобы мы могли понять ваши потребности и предложить лучшее решение</p>
+            </div>
+        </section>
+
+        <section class="brief-form-section">
+            <div class="container">
+                <div class="form-wrapper" style="max-width: 800px; margin: 0 auto;">
+                    <form id="briefForm" class="brief-form" style="background: linear-gradient(135deg, var(--surface-color) 0%, #2A2D3A 100%); padding: 2rem; border-radius: var(--radius); border: 1px solid var(--border-color);">
+                        <div class="form-section">
+                            <h2>Контактная информация</h2>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="fullName">Ваше имя *</label>
+                                    <input type="text" id="fullName" name="fullName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="telegram">Telegram для связи *</label>
+                                    <input type="text" id="telegram" name="telegram" placeholder="@username или +7..." required>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h2>Информация о проекте</h2>
+                            <div class="form-group">
+                                <label for="diplomaTopic">Тема диплома *</label>
+                                <textarea id="diplomaTopic" name="diplomaTopic" rows="3" placeholder="Укажите точную тему вашего дипломного проекта" required></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Ключевые технологии в вашем дипломе *</label>
+                                <div class="checkbox-group">
+                                    <label><input type="checkbox" name="technologies" value="html"> HTML/CSS</label>
+                                    <label><input type="checkbox" name="technologies" value="javascript"> JavaScript</label>
+                                    <label><input type="checkbox" name="technologies" value="python"> Python</label>
+                                    <label><input type="checkbox" name="technologies" value="java"> Java</label>
+                                    <label><input type="checkbox" name="technologies" value="csharp"> C#</label>
+                                    <label><input type="checkbox" name="technologies" value="nodejs"> Node.js</label>
+                                    <label><input type="checkbox" name="technologies" value="database"> Базы данных</label>
+                                    <label><input type="checkbox" name="technologies" value="ml"> Машинное обучение</label>
+                                    <label><input type="checkbox" name="technologies" value="ai"> Искусственный интеллект</label>
+                                    <label><input type="checkbox" name="technologies" value="mobile"> Мобильная разработка</label>
+                                    <label><input type="checkbox" name="technologies" value="other"> Другое</label>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="projectType">Тип проекта *</label>
+                                <select id="projectType" name="projectType" required>
+                                    <option value="">Выберите тип проекта</option>
+                                    <option value="landing">Лендинг (4-5 блоков)</option>
+                                    <option value="multipage">Многостраничник (5+ страниц)</option>
+                                    <option value="spa">SPA (одностраничное приложение)</option>
+                                    <option value="dashboard">Интерфейс с панелью управления</option>
+                                    <option value="interactive">Интерактивное веб-приложение</option>
+                                    <option value="educational">Образовательный тренажер</option>
+                                    <option value="visualization">Визуализация данных</option>
+                                    <option value="other">Другое</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h2>Функциональные требования</h2>
+                            <div class="form-group">
+                                <label>Желаемый функционал (отметьте все применимые пункты)</label>
+                                <div class="checkbox-group">
+                                    <label><input type="checkbox" name="features" value="responsive"> Адаптивная верстка</label>
+                                    <label><input type="checkbox" name="features" value="animation"> Анимации и переходы</label>
+                                    <label><input type="checkbox" name="features" value="forms"> Интерактивные формы</label>
+                                    <label><input type="checkbox" name="features" value="api"> Интеграция с API</label>
+                                    <label><input type="checkbox" name="features" value="charts"> Диаграммы и графики</label>
+                                    <label><input type="checkbox" name="features" value="map"> Карта</label>
+                                    <label><input type="checkbox" name="features" value="auth"> Авторизация пользователей</label>
+                                    <label><input type="checkbox" name="features" value="db"> Работа с базой данных</label>
+                                    <label><input type="checkbox" name="features" value="realtime"> Реал-тайм обновления</label>
+                                    <label><input type="checkbox" name="features" value="multilang"> Многоязычность</label>
+                                    <label><input type="checkbox" name="features" value="seo"> SEO оптимизация</label>
+                                    <label><input type="checkbox" name="features" value="analytics"> Интеграция с аналитикой</label>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contentSource">Источник контента для сайта</label>
+                                <select id="contentSource" name="contentSource">
+                                    <option value="student">Я предоставлю весь контент</option>
+                                    <option value="partially">Я предоставлю часть контента</option>
+                                    <option value="template">Нужны шаблоны для заполнения</option>
+                                    <option value="help">Нужна помощь в подготовке контента</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h2>Сроки и бюджет</h2>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="deadline">Планируемый срок защиты *</label>
+                                    <input type="date" id="deadline" name="deadline" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="budget">Планируемый бюджет (руб.)</label>
+                                    <input type="number" id="budget" name="budget" placeholder="Например: 15000">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h2>Дополнительная информация</h2>
+                            <div class="form-group">
+                                <label for="additionalInfo">Дополнительная информация</label>
+                                <textarea id="additionalInfo" name="additionalInfo" rows="5" placeholder="Расскажите подробнее о ваших пожеланиях, особенностях темы диплома, важных элементах, которые должны быть отражены в веб-приложении"></textarea>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="referenceSites">Примеры сайтов/приложений, которые нравятся</label>
+                                <textarea id="referenceSites" name="referenceSites" rows="3" placeholder="Укажите ссылки на сайты или приложения, которые вам нравятся, и объясните, что именно в них вас вдохновляет"></textarea>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <div class="form-group consent-group">
+                                <label>
+                                    <input type="checkbox" id="consent" name="consent" required>
+                                    Я даю согласие на обработку моих персональных данных в соответствии с <a href="legal.html">политикой конфиденциальности</a> *
+                                </label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary">Отправить техническое задание</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="contact-info">
+                    <h3>Контакты</h3>
+                    <p>Telegram: <a href="https://t.me/yourusername">@yourusername</a></p>
+                    <p>Email: <a href="mailto:info@studentworks.ru">info@studentworks.ru</a></p>
+                </div>
+                <div class="social-links">
+                    <h3>GitHub</h3>
+                    <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a>
+                </div>
+                <div class="legal">
+                    <a href="legal.html">Политика конфиденциальности</a>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 StudentWorks. Помогаем защищать дипломы на «отлично».</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script>
+        document.getElementById('briefForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData.entries());
+            
+            // Get checked technologies
+            const technologies = Array.from(document.querySelectorAll('input[name="technologies"]:checked'))
+                .map(checkbox => checkbox.value);
+            data.technologies = technologies;
+            
+            // Get checked features
+            const features = Array.from(document.querySelectorAll('input[name="features"]:checked'))
+                .map(checkbox => checkbox.value);
+            data.features = features;
+            
+            // Here we would normally send the data to the server
+            // For demo purposes, we'll just show an alert
+            console.log('Brief form submitted:', data);
+            
+            // Show success message
+            alert('Спасибо за отправку технического задания! Мы свяжемся с вами в Telegram в течение 24 часов для уточнения деталей.');
+            
+            // Reset form
+            this.reset();
+        });
+    </script>
+</body>
+</html>

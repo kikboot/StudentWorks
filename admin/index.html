@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Админ-панель | StudentWorks</title>
+    <meta name="description" content="Административная панель для управления заявками на дипломные проекты">
+    <meta property="og:title" content="Админ-панель | StudentWorks">
+    <meta property="og:description" content="Административная панель для управления заявками на дипломные проекты">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="admin.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="admin-header">
+        <div class="container">
+            <div class="admin-nav">
+                <div class="logo">
+                    <h1>Admin Panel</h1>
+                </div>
+                <div class="admin-user">
+                    <span id="currentUser">Администратор</span>
+                    <button id="logoutBtn" class="btn btn-secondary">Выйти</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="admin-main">
+        <div class="container">
+            <div class="admin-dashboard">
+                <aside class="sidebar">
+                    <nav>
+                        <ul>
+                            <li><a href="#" class="nav-link active" data-tab="dashboard">Дашборд</a></li>
+                            <li><a href="#" class="nav-link" data-tab="requests">Заявки</a></li>
+                            <li><a href="#" class="nav-link" data-tab="projects">Проекты</a></li>
+                            <li><a href="#" class="nav-link" data-tab="users">Клиенты</a></li>
+                            <li><a href="#" class="nav-link" data-tab="settings">Настройки</a></li>
+                        </ul>
+                    </nav>
+                </aside>
+
+                <section class="admin-content">
+                    <div id="dashboard" class="tab-content active">
+                        <h2>Дашборд</h2>
+                        <div class="stats-grid">
+                            <div class="stat-card">
+                                <h3>Всего заявок</h3>
+                                <p class="stat-number" id="totalRequests">0</p>
+                            </div>
+                            <div class="stat-card">
+                                <h3>Новые заявки</h3>
+                                <p class="stat-number" id="newRequests">0</p>
+                            </div>
+                            <div class="stat-card">
+                                <h3>В работе</h3>
+                                <p class="stat-number" id="inProgress">0</p>
+                            </div>
+                            <div class="stat-card">
+                                <h3>Завершено</h3>
+                                <p class="stat-number" id="completed">0</p>
+                            </div>
+                        </div>
+                        
+                        <div class="recent-activity">
+                            <h3>Недавняя активность</h3>
+                            <ul id="activityList">
+                                <li>Нет активности</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div id="requests" class="tab-content">
+                        <h2>Заявки на дипломные проекты</h2>
+                        <div class="controls">
+                            <input type="text" id="searchRequests" placeholder="Поиск по заявкам...">
+                            <select id="statusFilter">
+                                <option value="all">Все статусы</option>
+                                <option value="new">Новая</option>
+                                <option value="in-progress">В работе</option>
+                                <option value="completed">Завершена</option>
+                                <option value="cancelled">Отменена</option>
+                            </select>
+                        </div>
+                        
+                        <div class="table-responsive">
+                            <table class="requests-table">
+                                <thead>
+                                    <tr>
+                                        <th>ID</th>
+                                        <th>Имя</th>
+                                        <th>Telegram</th>
+                                        <th>Тема диплома</th>
+                                        <th>Дата</th>
+                                        <th>Статус</th>
+                                        <th>Действия</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="requestsTableBody">
+                                    <!-- Requests will be loaded here -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div id="projects" class="tab-content">
+                        <h2>Проекты</h2>
+                        <div class="controls">
+                            <button id="addProjectBtn" class="btn btn-primary">Добавить проект</button>
+                        </div>
+                        
+                        <div class="projects-grid" id="projectsGrid">
+                            <!-- Projects will be loaded here -->
+                        </div>
+                    </div>
+
+                    <div id="users" class="tab-content">
+                        <h2>Клиенты</h2>
+                        <div class="table-responsive">
+                            <table class="users-table">
+                                <thead>
+                                    <tr>
+                                        <th>ID</th>
+                                        <th>Имя</th>
+                                        <th>Telegram</th>
+                                        <th>Email</th>
+                                        <th>Проекты</th>
+                                        <th>Дата регистрации</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="usersTableBody">
+                                    <!-- Users will be loaded here -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div id="settings" class="tab-content">
+                        <h2>Настройки</h2>
+                        <div class="settings-form">
+                            <div class="form-group">
+                                <label for="adminName">Имя администратора</label>
+                                <input type="text" id="adminName" value="Администратор">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="notificationEmail">Email для уведомлений</label>
+                                <input type="email" id="notificationEmail" value="admin@studentworks.ru">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="newRequestNotification">
+                                    <input type="checkbox" id="newRequestNotification" checked>
+                                    Уведомлять о новых заявках
+                                </label>
+                            </div>
+                            
+                            <button class="btn btn-primary" id="saveSettingsBtn">Сохранить настройки</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal for viewing/editing requests -->
+    <div id="requestModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Детали заявки</h2>
+            <div id="requestDetails">
+                <!-- Request details will be loaded here -->
+            </div>
+            <div class="modal-actions">
+                <select id="statusChangeSelect">
+                    <option value="new">Новая</option>
+                    <option value="in-progress">В работе</option>
+                    <option value="completed">Завершена</option>
+                    <option value="cancelled">Отменена</option>
+                </select>
+                <button id="updateStatusBtn" class="btn btn-primary">Обновить статус</button>
+                <button id="deleteRequestBtn" class="btn btn-error">Удалить заявку</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Документация | StudentWorks</title>
+    <meta name="description" content="Документация по проектам, созданным студией StudentWorks">
+    <meta property="og:title" content="Документация | StudentWorks">
+    <meta property="og:description" content="Документация по проектам, созданным студией StudentWorks">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <h1>StudentWorks</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="../index.html">Главная</a></li>
+                    <li><a href="../index.html#portfolio">Портфолио</a></li>
+                    <li><a href="../index.html#calculator">Калькулятор</a></li>
+                    <li><a href="../index.html#faq">FAQ</a></li>
+                    <li><a href="portfolio.html">Портфолио</a></li>
+                    <li><a href="brief.html">Бриф</a></li>
+                    <li><a href="audience.html">Для кого</a></li>
+                    <li><a href="docs.html">Документация</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="docs-header">
+            <div class="container">
+                <h1>Документация к проекту</h1>
+                <p>Все, что нужно знать о вашем дипломном веб-проекте</p>
+            </div>
+        </section>
+
+        <section class="docs-navigation">
+            <div class="container">
+                <h2>Содержание</h2>
+                <ul class="docs-menu">
+                    <li><a href="#structure">Структура проекта</a></li>
+                    <li><a href="#setup">Установка и запуск</a></li>
+                    <li><a href="#content">Изменение контента</a></li>
+                    <li><a href="#code">Обзор кода</a></li>
+                    <li><a href="#deployment">Развертывание</a></li>
+                    <li><a href="#support">Поддержка</a></li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="structure" class="doc-section">
+            <div class="container">
+                <h2>Структура проекта</h2>
+                <div class="code-block">
+                    <pre><code>/project-root
+├── index.html                 # Главная страница
+├── css/
+│   ├── main.css              # Основные стили
+│   └── responsive.css        # Адаптивные стили
+├── js/
+│   ├── main.js               # Основной скрипт
+│   └── components/           # Компоненты
+├── images/                   # Изображения
+├── assets/                   # Дополнительные ресурсы
+├── pages/                    # Дополнительные страницы
+│   ├── portfolio.html
+│   ├── brief.html
+│   ├── audience.html
+│   └── docs.html
+└── README.md                 # Документация проекта</code></pre>
+                </div>
+                <p>Проект организован по принципам модульности и читаемости кода. Каждая часть проекта находится в соответствующей директории, что позволяет легко ориентироваться в коде.</p>
+            </div>
+        </section>
+
+        <section id="setup" class="doc-section">
+            <div class="container">
+                <h2>Установка и запуск локально</h2>
+                <h3>Требования:</h3>
+                <ul>
+                    <li>Web-браузер (Chrome, Firefox, Safari, Edge)</li>
+                    <li>Текстовый редактор (VSCode рекомендуется)</li>
+                    <li>Git (для клонирования репозитория)</li>
+                </ul>
+                
+                <h3>Шаги для запуска:</h3>
+                <ol>
+                    <li>Скачайте архив проекта или клонируйте репозиторий: 
+                        <div class="code-block">
+                            <pre><code>git clone https://github.com/yourusername/your-diploma-project.git</code></pre>
+                        </div>
+                    </li>
+                    <li>Откройте папку проекта в текстовом редакторе</li>
+                    <li>Откройте файл <code>index.html</code> в браузере двойным щелчком или через пункт меню "Открыть файл"</li>
+                    <li>Для разработки используйте Live Server плагин в VSCode для автоматического обновления при изменении файлов</li>
+                </ol>
+                
+                <h3>Для разработки с сервером Node.js:</h3>
+                <div class="code-block">
+                    <pre><code># Установите зависимости
+npm install
+
+# Запустите локальный сервер
+npm start</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section id="content" class="doc-section">
+            <div class="container">
+                <h2>Изменение контента</h2>
+                <h3>Текстовое содержимое:</h3>
+                <p>Все текстовые элементы находятся непосредственно в HTML файлах. Для изменения текста найдите соответствующий тег и замените содержимое.</p>
+                
+                <div class="code-block">
+                    <pre><code><!-- Пример изменения заголовка -->
+<h1>Старый заголовок</h1>
+<!-- Меняем на -->
+<h1>Новый заголовок для вашего диплома</h1></code></pre>
+                </div>
+                
+                <h3>Изображения:</h3>
+                <p>Для замены изображений:</p>
+                <ol>
+                    <li>Поместите новые изображения в папку <code>images/</code></li>
+                    <li>Измените атрибут <code>src</code> тега <code><img></code> на новое имя файла</li>
+                    <li>Обязательно обновите атрибут <code>alt</code> для доступности</li>
+                </ol>
+                
+                <h3>Цветовая схема:</h3>
+                <p>Цвета определены в CSS переменных в начале файла <code>css/main.css</code>:</p>
+                <div class="code-block">
+                    <pre><code>:root {
+  --primary-color: #2563EB;      /* Основной цвет */
+  --secondary-color: #10B981;    /* Вторичный цвет */
+  --text-primary: #1F2937;       /* Основной текст */
+  --background-color: #FFFFFF;   /* Цвет фона */
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section id="code" class="doc-section">
+            <div class="container">
+                <h2>Обзор кода</h2>
+                
+                <h3>HTML-структура:</h3>
+                <p>Проект использует семантические элементы HTML5 для лучшей структуры и SEO:</p>
+                <ul>
+                    <li><code><header></code> - шапка сайта с навигацией</li>
+                    <li><code><main></code> - основное содержимое</li>
+                    <li><code><section></code> - логические разделы</li>
+                    <li><code><article></code> - независимые статьи</li>
+                    <li><code><aside></code> - дополнительная информация</li>
+                    <li><code><footer></code> - нижняя часть сайта</li>
+                </ul>
+                
+                <h3>CSS-архитектура:</h3>
+                <p>Стили организованы по методологии BEM с использованием CSS Grid и Flexbox:</p>
+                <ul>
+                    <li>Переменные CSS для унификации цветов и размеров</li>
+                    <li>Grid для основных макетов</li>
+                    <li>Flexbox для компонентов и выравнивания</li>
+                    <li>Медиа-запросы для адаптивности</li>
+                </ul>
+                
+                <h3>JavaScript-функциональность:</h3>
+                <p>Чистый JavaScript (Vanilla JS) без использования фреймворков:</p>
+                <ul>
+                    <li>Интерактивный калькулятор стоимости</li>
+                    <li>Аккордеон для FAQ</li>
+                    <li>Фильтрация портфолио</li>
+                    <li>Плавная прокрутка</li>
+                    <li>Валидация форм</li>
+                </ul>
+                
+                <div class="code-block">
+                    <pre><code>// Пример JavaScript-компонента
+function initCalculator() {
+  const projectTypeSelect = document.getElementById('project-type');
+  const totalPriceElement = document.getElementById('total-price');
+  
+  projectTypeSelect.addEventListener('change', function() {
+    const basePrice = getBasePrice(this.value);
+    totalPriceElement.textContent = formatPrice(basePrice);
+  });
+}</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section id="deployment" class="doc-section">
+            <div class="container">
+                <h2>Развертывание проекта</h2>
+                
+                <h3>На GitHub Pages:</h3>
+                <ol>
+                    <li>Создайте репозиторий на GitHub</li>
+                    <li>Загрузите все файлы проекта в репозиторий</li>
+                    <li>В настройках репозитория включите GitHub Pages</li>
+                    <li>Выберите ветку (обычно main или master)</li>
+                </ol>
+                
+                <h3>На хостинге:</h3>
+                <ol>
+                    <li>Загрузите все файлы проекта через FTP или панель управления хостинга</li>
+                    <li>Убедитесь, что структура папок сохранена</li>
+                    <li>Проверьте, что файл <code>index.html</code> находится в корневой директории</li>
+                </ol>
+                
+                <h3>Домен и SSL:</h3>
+                <p>Для полноценного дипломного проекта рекомендуется:</p>
+                <ul>
+                    <li>Зарегистрировать доменное имя</li>
+                    <li>Настроить SSL-сертификат для HTTPS</li>
+                    <li>Проверить корректность всех ссылок при переносе</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="support" class="doc-section">
+            <div class="container">
+                <h2>Поддержка и помощь</h2>
+                
+                <h3>Частые вопросы:</h3>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <h4>Как изменить контактную информацию?</h4>
+                        <p>Отредактируйте файлы <code>index.html</code> и <code>pages/*.html</code>, найдя блоки с классом <code>contact-info</code>.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h4>Как добавить новый раздел?</h4>
+                        <p>Создайте новый HTML-файл в папке <code>pages/</code> или добавьте секцию в существующий файл с использованием семантических тегов.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h4>Как обновить навигацию?</h4>
+                        <p>Измените элементы списка с классом <code>nav-menu</code> во всех HTML-файлах.</p>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <h4>Как работает адаптивность?</h4>
+                        <p>Проект использует мобильную стратегию (mobile-first) с медиа-запросами для экранов шириной 768px, 1024px и 1440px.</p>
+                    </div>
+                </div>
+                
+                <h3>Техническая поддержка:</h3>
+                <p>Если у вас возникли проблемы с проектом:</p>
+                <ul>
+                    <li>Проверьте консоль браузера (F12 → Консоль) на наличие ошибок</li>
+                    <li>Убедитесь, что все пути к файлам указаны правильно</li>
+                    <li>Проверьте, что файлы не повреждены</li>
+                    <li>Свяжитесь со мной через Telegram @yourusername для помощи</li>
+                </ul>
+                
+                <div class="support-cta">
+                    <h3>Нужна помощь?</h3>
+                    <p>Если у вас остались вопросы по эксплуатации проекта, я готов помочь!</p>
+                    <a href="https://t.me/yourusername" class="btn btn-primary">Связаться в Telegram</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="contact-info">
+                    <h3>Контакты</h3>
+                    <p>Telegram: <a href="https://t.me/yourusername">@yourusername</a></p>
+                    <p>Email: <a href="mailto:info@studentworks.ru">info@studentworks.ru</a></p>
+                </div>
+                <div class="social-links">
+                    <h3>GitHub</h3>
+                    <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a>
+                </div>
+                <div class="legal">
+                    <a href="legal.html">Политика конфиденциальности</a>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 StudentWorks. Помогаем защищать дипломы на «отлично».</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

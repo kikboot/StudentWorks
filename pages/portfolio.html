@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио | StudentWorks</title>
+    <meta name="description" content="Портфолио дипломных лендингов и веб-проектов для студентов, выполненных студией StudentWorks">
+    <meta property="og:title" content="Портфолио | StudentWorks">
+    <meta property="og:description" content="Портфолио дипломных лендингов и веб-проектов для студентов, выполненных студией StudentWorks">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <h1>StudentWorks</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="../index.html">Главная</a></li>
+                    <li><a href="../index.html#portfolio">Портфолио</a></li>
+                    <li><a href="../index.html#calculator">Калькулятор</a></li>
+                    <li><a href="../index.html#faq">FAQ</a></li>
+                    <li><a href="brief.html">Бриф</a></li>
+                    <li><a href="audience.html">Для кого</a></li>
+                    <li><a href="docs.html">Документация</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="portfolio-page-header">
+            <div class="container">
+                <h1>Наши работы</h1>
+                <p>Примеры дипломных лендингов и веб-проектов, созданных для студентов</p>
+            </div>
+        </section>
+
+        <section class="portfolio-filters">
+            <div class="container">
+                <h2>Фильтры по технологиям</h2>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Все проекты</button>
+                    <button class="filter-btn" data-filter="html-css">HTML/CSS</button>
+                    <button class="filter-btn" data-filter="javascript">JavaScript</button>
+                    <button class="filter-btn" data-filter="nodejs">Node.js</button>
+                    <button class="filter-btn" data-filter="react">React</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="portfolio-gallery">
+            <div class="container">
+                <div class="portfolio-grid">
+                    <div class="portfolio-item" data-category="html-css">
+                        <div class="portfolio-image">
+                            <img src="../images/project1.jpg" alt="Лендинг для диплома по Data Science">
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Лендинг для диплома по Data Science</h3>
+                            <p>Интерактивная визуализация алгоритмов на D3.js</p>
+                            <div class="portfolio-tech">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">D3.js</span>
+                            </div>
+                            <div class="portfolio-actions">
+                                <a href="#" target="_blank" class="btn btn-secondary">Демо</a>
+                                <a href="#" target="_blank" class="btn btn-primary">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="portfolio-item" data-category="javascript">
+                        <div class="portfolio-image">
+                            <img src="../images/project1.jpg" alt="Многостраничник для диплома по Web-разработке">
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Многостраничник для диплома по Web-разработке</h3>
+                            <p>Современный интерфейс с адаптивной версткой</p>
+                            <div class="portfolio-tech">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Webpack</span>
+                            </div>
+                            <div class="portfolio-actions">
+                                <a href="#" target="_blank" class="btn btn-secondary">Демо</a>
+                                <a href="#" target="_blank" class="btn btn-primary">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="portfolio-item" data-category="nodejs">
+                        <div class="portfolio-image">
+                            <img src="../images/project1.jpg" alt="Лендинг для диплома по UI/UX">
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Лендинг для диплома по UI/UX</h3>
+                            <p>Интерактивные прототипы и демонстрация процесса</p>
+                            <div class="portfolio-tech">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">Express</span>
+                            </div>
+                            <div class="portfolio-actions">
+                                <a href="#" target="_blank" class="btn btn-secondary">Демо</a>
+                                <a href="#" target="_blank" class="btn btn-primary">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="portfolio-item" data-category="html-css">
+                        <div class="portfolio-image">
+                            <img src="../images/project1.jpg" alt="Лендинг для диплома по Machine Learning">
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Лендинг для диплома по Machine Learning</h3>
+                            <p>Визуализация моделей и результатов обучения</p>
+                            <div class="portfolio-tech">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Chart.js</span>
+                            </div>
+                            <div class="portfolio-actions">
+                                <a href="#" target="_blank" class="btn btn-secondary">Демо</a>
+                                <a href="#" target="_blank" class="btn btn-primary">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="portfolio-item" data-category="react">
+                        <div class="portfolio-image">
+                            <img src="../images/project1.jpg" alt="SPA для диплома по Fullstack разработке">
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>SPA для диплома по Fullstack разработке</h3>
+                            <p>Одностраничное приложение с REST API</p>
+                            <div class="portfolio-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Redux</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">MongoDB</span>
+                            </div>
+                            <div class="portfolio-actions">
+                                <a href="#" target="_blank" class="btn btn-secondary">Демо</a>
+                                <a href="#" target="_blank" class="btn btn-primary">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="portfolio-item" data-category="javascript">
+                        <div class="portfolio-image">
+                            <img src="../images/project1.jpg" alt="Интерактивный тренажер для диплома по образованию">
+                        </div>
+                        <div class="portfolio-info">
+                            <h3>Интерактивный тренажер для диплома по образованию</h3>
+                            <p>Образовательное веб-приложение с прогрессом</p>
+                            <div class="portfolio-tech">
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">Canvas API</span>
+                            </div>
+                            <div class="portfolio-actions">
+                                <a href="#" target="_blank" class="btn btn-secondary">Демо</a>
+                                <a href="#" target="_blank" class="btn btn-primary">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="contact-info">
+                    <h3>Контакты</h3>
+                    <p>Telegram: <a href="https://t.me/yourusername">@yourusername</a></p>
+                    <p>Email: <a href="mailto:info@studentworks.ru">info@studentworks.ru</a></p>
+                </div>
+                <div class="social-links">
+                    <h3>GitHub</h3>
+                    <a href="https://github.com/yourusername" target="_blank">github.com/yourusername</a>
+                </div>
+                <div class="legal">
+                    <a href="legal.html">Политика конфиденциальности</a>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 StudentWorks. Помогаем защищать дипломы на «отлично».</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script>
+        // Filter functionality for portfolio items
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const portfolioItems = document.querySelectorAll('.portfolio-item');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    // Remove active class from all buttons
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    
+                    // Add active class to clicked button
+                    button.classList.add('active');
+                    
+                    // Get filter value
+                    const filterValue = button.getAttribute('data-filter');
+                    
+                    // Show/hide portfolio items based on filter
+                    portfolioItems.forEach(item => {
+                        if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+                            item.style.display = 'block';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
